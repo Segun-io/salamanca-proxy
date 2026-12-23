@@ -18,7 +18,9 @@
     "@salamanca-proxy/auth": "workspace:*",
     "@salamanca-proxy/db": "workspace:*",
     "@salamanca-proxy/env": "workspace:*",
+    "@salamanca-proxy/integrations": "workspace:*",
     "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
     "zod": "catalog:"
   },
   "devDependencies": {

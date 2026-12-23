@@ -17,6 +17,7 @@
     "@salamanca-proxy/auth": "workspace:*",
     "@salamanca-proxy/db": "workspace:*",
     "@salamanca-proxy/env": "workspace:*",
+    "@salamanca-proxy/integrations": "workspace:*",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
     "hono": "catalog:",
